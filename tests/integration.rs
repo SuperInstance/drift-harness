@@ -23,9 +23,7 @@ fn declare_band_cli_on_frozen_measurements() {
         "b40278f0c826dc1dd9e018555dd4f3e3e0434588002567c3e3149f5ea8d51b81"
     );
 
-    let out_dir =
-        PathBuf::from(std::env::var("TMPDIR").unwrap_or_else(|_| "/home/proart/tmp".into()))
-            .join("drift-harness-declare-band");
+    let out_dir = std::env::temp_dir().join("drift-harness-declare-band");
     fs::create_dir_all(&out_dir).expect("scratch dir");
     let out = out_dir.join("band-declaration.json");
 

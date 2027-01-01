@@ -19,7 +19,7 @@ checksum = "ed23795d038406f877aa96eff3c2bcd6cb24ffb5d86da2eea5671761bfecdb9c"
 
 [[package]]
 name = "drift-harness"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "bvh-canon",
  "honest-core",

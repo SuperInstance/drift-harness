@@ -1,0 +1,426 @@
+{
+  "schema": "drift-harness/verdict-headlines/v0",
+  "source": "copied from frozen experiment reports; experiment not re-run",
+  "reports": [
+    {
+      "file": "verdict-primary.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-design-band.json",
+      "verdict": "REFUSE-BUDGET",
+      "claim": "bounded-agreement",
+      "band": 16,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-unbounded.json",
+      "verdict": "REFUSE-UNCERTIFIED-CLAIM",
+      "claim": "bounded-agreement",
+      "band": null,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-h1.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-h2.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-h3.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-h4.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-wide-h1.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -2,
+          "hi": 2,
+          "full": false
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-wide-h2.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -4,
+          "hi": 4,
+          "full": false
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-wide-h3.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -6,
+          "hi": 6,
+          "full": false
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "verdict-offsets-wide-h4.json",
+      "verdict": "ACCEPT",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 88,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -8,
+          "hi": 8,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    },
+    {
+      "file": "adversarial-verdict.json",
+      "verdict": "REFUSE-BUDGET",
+      "claim": "bounded-agreement",
+      "band": 128,
+      "max_abs_deviation": 5522,
+      "offsets": [
+        {
+          "clock": 1,
+          "lo": 0,
+          "hi": 0,
+          "full": true
+        },
+        {
+          "clock": 2,
+          "lo": -1,
+          "hi": 1,
+          "full": true
+        }
+      ],
+      "readers": [
+        {
+          "name": "reference-bvh-canon-0.1.0",
+          "provenance": "REAL",
+          "clock": 1
+        },
+        {
+          "name": "bevy-headless-0.20.1",
+          "provenance": "REAL",
+          "clock": 2
+        }
+      ],
+      "first_divergent_frame": 0,
+      "compared_windows": 40
+    }
+  ]
+}

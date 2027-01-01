@@ -1,0 +1,167 @@
+{
+  "adversarial_injection": {
+    "from_frame": 320,
+    "joint": "head",
+    "reader": "bevy-headless-0.20.1",
+    "rotation": "10 deg about local Z, q' = q * quat(10deg)"
+  },
+  "adversarial_localization_file": "adversarial-localization.json",
+  "band": {
+    "b_decl": 128,
+    "b_design": 16,
+    "max_abs_deviation_q16": 88
+  },
+  "d1_determinism": {
+    "identical": true,
+    "run_a_sha256": "92dd4cebc36a9cf3d8024b778cd5b313d27814919285cfffe07fe95864fcef80",
+    "run_b_sha256": "92dd4cebc36a9cf3d8024b778cd5b313d27814919285cfffe07fe95864fcef80"
+  },
+  "d4_note": "the primary model's declared range [-1,1] dominates for all h in {1..4} (set capped at [-1,1]); the wide sweep (declared [-8,8]) is the supplementary control demonstrating actor-clocks widening on REAL logs",
+  "d4_offset_widening": [
+    {
+      "file": "reports/verdict-offsets-h1.json",
+      "offsets": "clock1:[0,0] clock2:[-1,1]"
+    },
+    {
+      "file": "reports/verdict-offsets-h2.json",
+      "offsets": "clock1:[0,0] clock2:[-1,1]"
+    },
+    {
+      "file": "reports/verdict-offsets-h3.json",
+      "offsets": "clock1:[0,0] clock2:[-1,1]"
+    },
+    {
+      "file": "reports/verdict-offsets-h4.json",
+      "offsets": "clock1:[0,0] clock2:[-1,1]"
+    }
+  ],
+  "generated_unix": 1798671940,
+  "provenance": {
+    "engine": "REAL",
+    "note": "first REAL cross-stream run of motion-replay-cert 0.1.0 against real engine output",
+    "reference": "REAL"
+  },
+  "schema": "engine-drift/summary/v0",
+  "verdicts": [
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-primary.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 16,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-design-band.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "REFUSE-BUDGET",
+      "verdict": "REFUSE-BUDGET"
+    },
+    {
+      "band": null,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-unbounded.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "REFUSE-UNCERTIFIED-CLAIM",
+      "verdict": "REFUSE-UNCERTIFIED-CLAIM"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-h1.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-h2.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-h3.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-h4.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-wide-h1.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-2,2]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-wide-h2.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-4,4]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-wide-h3.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-6,6]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/verdict-offsets-wide-h4.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 88,
+      "offsets": "clock1:[0,0] clock2:[-8,8]",
+      "reverify_verdict": "ACCEPT",
+      "verdict": "ACCEPT"
+    },
+    {
+      "band": 128,
+      "claim": "bounded-agreement",
+      "file": "reports/adversarial-verdict.json",
+      "first_divergent_frame": 0,
+      "max_abs_deviation_q16": 5522,
+      "offsets": "clock1:[0,0] clock2:[-1,1]",
+      "reverify_verdict": "REFUSE-BUDGET",
+      "verdict": "REFUSE-BUDGET"
+    }
+  ]
+}
