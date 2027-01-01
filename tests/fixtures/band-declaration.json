@@ -1,0 +1,25 @@
+{
+  "schema": "engine-drift/band-declaration/v0",
+  "generated_unix": 1798671472,
+  "b_design": 16,
+  "b_decl": 128,
+  "ladder": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "max_abs_deviation_q16": 88,
+  "measurements_sha256": "b40278f0c826dc1dd9e018555dd4f3e3e0434588002567c3e3149f5ea8d51b81",
+  "frozen_before_verdict": true,
+  "rule": "PROTOCOL.md §6: B_decl = smallest ladder value >= measured max_abs_deviation, frozen before any verdict runs; never re-fit after."
+}

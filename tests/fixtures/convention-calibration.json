@@ -1,0 +1,250 @@
+{
+ "bvh_frame_time": 0.008333,
+ "bvh_frames": 7200,
+ "calibratable_joints": [
+  "head",
+  "lfoot",
+  "lhand",
+  "ltoes",
+  "rhand",
+  "root",
+  "rtoes"
+ ],
+ "channel_count": 44,
+ "comparison_window_frames": 640,
+ "frame_mapping": "scene_frame = bvh_frame + 1 ; file_frame = bvh_frame + 0",
+ "glb_bytes": 6386720,
+ "interpolations": [
+  "LINEAR"
+ ],
+ "key_counts": [
+  7200
+ ],
+ "key_time": {
+  "declared_frame_time": 0.008333,
+  "distinct_dt": [
+   0.008332999
+  ],
+  "first_times": [
+   0.0
+  ],
+  "worst_abs_alignment_error_sampled": 4.633483889904255e-07
+ },
+ "props": [
+  "rotation",
+  "scale",
+  "translation"
+ ],
+ "rotation_calibratable": {
+  "head": {
+   "G": [
+    0.019484009594,
+    6.0688e-08,
+    0.052084513009,
+    0.998452603817
+   ],
+   "motion_energy_deg_first_last": [
+    0.0,
+    0.0,
+    0.0,
+    15.17,
+    4.98,
+    -24.69
+   ],
+   "n_winners": 1,
+   "perm": "zxy",
+   "side": "left",
+   "spread": 1.0056590756370512e-06
+  },
+  "lfoot": {
+   "G": [
+    0.068599522114,
+    0.784092485905,
+    0.542922735214,
+    0.292793601751
+   ],
+   "motion_energy_deg_first_last": [
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_winners": 12,
+   "perm": "xyz",
+   "side": "left",
+   "spread": 1.1920928955078125e-07
+  },
+  "lhand": {
+   "G": [
+    -4.72043e-07,
+    -2.51581e-07,
+    0.707107380795,
+    0.707106226394
+   ],
+   "motion_energy_deg_first_last": [
+    24.69,
+    34.0,
+    8.65,
+    29.47,
+    35.43,
+    3.07
+   ],
+   "n_winners": 1,
+   "perm": "zxy",
+   "side": "left",
+   "spread": 5.883547667812072e-07
+  },
+  "ltoes": {
+   "G": [
+    -0.787087500095,
+    5.67961e-07,
+    0.244360804558,
+    0.566375374794
+   ],
+   "motion_energy_deg_first_last": [
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_winners": 12,
+   "perm": "xyz",
+   "side": "left",
+   "spread": 5.960464477539063e-08
+  },
+  "rhand": {
+   "G": [
+    1.399487e-06,
+    8.26794e-07,
+    -0.70710695935,
+    0.707106671723
+   ],
+   "motion_energy_deg_first_last": [
+    -16.04,
+    36.85,
+    -12.59,
+    -0.5,
+    44.16,
+    -26.66
+   ],
+   "n_winners": 1,
+   "perm": "zxy",
+   "side": "left",
+   "spread": 5.656559938227446e-07
+  },
+  "root": {
+   "G": [
+    0.97491343885,
+    2.00655e-07,
+    -0.193912896527,
+    0.109277267669
+   ],
+   "motion_energy_deg_first_last": [
+    -4.8,
+    7.97,
+    33.68,
+    -4.59,
+    5.44,
+    48.11
+   ],
+   "n_winners": 1,
+   "perm": "zxy",
+   "side": "right",
+   "spread": 3.0124758532146245e-07
+  },
+  "rtoes": {
+   "G": [
+    -0.825067222118,
+    1.350026e-06,
+    -0.237123519182,
+    0.512870848179
+   ],
+   "motion_energy_deg_first_last": [
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_winners": 6,
+   "perm": "xyz",
+   "side": "left",
+   "spread": 1.6504479205536882e-07
+  }
+ },
+ "rotation_excluded": {
+  "lfemur": {
+   "best_spread": 0.23122056701636454
+  },
+  "lhumerus": {
+   "best_spread": 0.14610524231345973
+  },
+  "lowerback": {
+   "best_spread": 0.0016302611045167052
+  },
+  "lradius": {
+   "best_spread": 0.15781412796971472
+  },
+  "lshoulderjoint": {
+   "best_spread": 0.001614912457125861
+  },
+  "ltibia": {
+   "best_spread": 0.4632157130911035
+  },
+  "neck": {
+   "best_spread": 0.0038385410231893055
+  },
+  "rfemur": {
+   "best_spread": 0.27100785656214443
+  },
+  "rfoot": {
+   "best_spread": 0.22572717331241574
+  },
+  "rhumerus": {
+   "best_spread": 0.0860586375343167
+  },
+  "rradius": {
+   "best_spread": 0.0639652774226247
+  },
+  "rshoulderjoint": {
+   "best_spread": 0.0016473684293939472
+  },
+  "rtibia": {
+   "best_spread": 0.5681969369040665
+  },
+  "thorax": {
+   "best_spread": 0.0006807183988336725
+  },
+  "upperback": {
+   "best_spread": 0.0010206232405294106
+  }
+ },
+ "search_space": {
+  "rotation": "6 extrinsic composition orders x {left,right} per-joint constant G, constancy over all 640 comparison frames",
+  "tie_break": "smallest spread, then left before right, then lexicographic composition",
+  "translation": "48 signed permutations, scale 1.0, over all frames"
+ },
+ "status": "CALIBRATED",
+ "tolerances": {
+  "rotation": 0.0001,
+  "translation": 0.01
+ },
+ "translation_mapping": {
+  "max_err": 0.0013121582031203616,
+  "perm": [
+   0,
+   1,
+   2
+  ],
+  "signs": [
+   1,
+   1,
+   1
+  ]
+ }
+}

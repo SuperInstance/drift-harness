@@ -1,0 +1,347 @@
+{
+  "schema": "engine-drift/measurements/v0",
+  "generated_unix": 1798671471,
+  "inputs": {
+    "bevy_stream_sha256": "92dd4cebc36a9cf3d8024b778cd5b313d27814919285cfffe07fe95864fcef80",
+    "bvh_sha256": "a6d71b2bb754a5dce869dd1e47b2eb370afa135a4ed6a2b2e671603781027cf0",
+    "calibration_sha256": "ca6b01151b18180ce602a8cd886f424f0f6aeb6de16b097f0b6af0ba897e8c47",
+    "glb_sha256": "8cd7922674da74cb4f9595cab277aad88cb091fccc15d08b00b3bc8513973738"
+  },
+  "frame_count": 640,
+  "channel_count": 31,
+  "channels": [
+    {
+      "name": "root:t0",
+      "max_abs_dev_q16": 38,
+      "motion_energy_bevy": 363.15406799316406,
+      "motion_energy_ref": 363.1532
+    },
+    {
+      "name": "root:t1",
+      "max_abs_dev_q16": 5,
+      "motion_energy_bevy": 4.128738403320298,
+      "motion_energy_ref": 4.128799999999998
+    },
+    {
+      "name": "root:t2",
+      "max_abs_dev_q16": 88,
+      "motion_energy_bevy": 438.4881896972656,
+      "motion_energy_ref": 438.486
+    },
+    {
+      "name": "root:r0",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.07442110776901245,
+      "motion_energy_ref": 0.07442108148894633
+    },
+    {
+      "name": "root:r1",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.053743284195661545,
+      "motion_energy_ref": 0.053743388088846065
+    },
+    {
+      "name": "root:r2",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.12862887978553772,
+      "motion_energy_ref": 0.12862878683949897
+    },
+    {
+      "name": "root:r3",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.05418051965534687,
+      "motion_energy_ref": 0.05418080227338112
+    },
+    {
+      "name": "head:r0",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.09838425181806086,
+      "motion_energy_ref": 0.09838616550147225
+    },
+    {
+      "name": "head:r1",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.21211577799010684,
+      "motion_energy_ref": 0.21211673495886718
+    },
+    {
+      "name": "head:r2",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.13356566429138184,
+      "motion_energy_ref": 0.1335659267788943
+    },
+    {
+      "name": "head:r3",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.04097074270248391,
+      "motion_energy_ref": 0.0409708868767652
+    },
+    {
+      "name": "lhand:r0",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.08322109282016754,
+      "motion_energy_ref": 0.08322147566106049
+    },
+    {
+      "name": "lhand:r1",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.12262910604476929,
+      "motion_energy_ref": 0.1226301380344533
+    },
+    {
+      "name": "lhand:r2",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.09541094303131104,
+      "motion_energy_ref": 0.09541159721506409
+    },
+    {
+      "name": "lhand:r3",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.11231604218482971,
+      "motion_energy_ref": 0.11231664036898426
+    },
+    {
+      "name": "rhand:r0",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.06660420447587967,
+      "motion_energy_ref": 0.06660451347137425
+    },
+    {
+      "name": "rhand:r1",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.1476653516292572,
+      "motion_energy_ref": 0.14766487889148272
+    },
+    {
+      "name": "rhand:r2",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.13003993034362793,
+      "motion_energy_ref": 0.1300392778436006
+    },
+    {
+      "name": "rhand:r3",
+      "max_abs_dev_q16": 1,
+      "motion_energy_bevy": 0.08902430534362793,
+      "motion_energy_ref": 0.08902390013183414
+    },
+    {
+      "name": "rtoes:r0",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 0.012744605541229248,
+      "motion_energy_ref": 0.01274468773956361
+    },
+    {
+      "name": "rtoes:r1",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 0.008827162440866232,
+      "motion_energy_ref": 0.00882723344160512
+    },
+    {
+      "name": "rtoes:r2",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 0.003887355327606201,
+      "motion_energy_ref": 0.0038873815101651554
+    },
+    {
+      "name": "rtoes:r3",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 0.02232801914215088,
+      "motion_energy_ref": 0.022328096931137464
+    },
+    {
+      "name": "lfoot:r0",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 8.195638656616211e-8,
+      "motion_energy_ref": 0.0
+    },
+    {
+      "name": "lfoot:r1",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 1.1920928955078125e-7,
+      "motion_energy_ref": 0.0
+    },
+    {
+      "name": "lfoot:r2",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 1.1920928955078125e-7,
+      "motion_energy_ref": 0.0
+    },
+    {
+      "name": "lfoot:r3",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 5.960464477539063e-8,
+      "motion_energy_ref": 0.0
+    },
+    {
+      "name": "ltoes:r0",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 5.960464477539063e-8,
+      "motion_energy_ref": 0.0
+    },
+    {
+      "name": "ltoes:r1",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 6.626214599236846e-8,
+      "motion_energy_ref": 0.0
+    },
+    {
+      "name": "ltoes:r2",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 7.450580596923828e-8,
+      "motion_energy_ref": 0.0
+    },
+    {
+      "name": "ltoes:r3",
+      "max_abs_dev_q16": 0,
+      "motion_energy_bevy": 1.1920928955078125e-7,
+      "motion_energy_ref": 0.0
+    }
+  ],
+  "max_abs_deviation_q16": 88,
+  "first_divergent_window": 0,
+  "first_divergent_frame": 0,
+  "compared_windows": 40,
+  "per_window_max_q16": [
+    61,
+    57,
+    53,
+    48,
+    45,
+    40,
+    36,
+    32,
+    29,
+    25,
+    22,
+    17,
+    13,
+    8,
+    4,
+    4,
+    9,
+    12,
+    16,
+    22,
+    26,
+    30,
+    35,
+    38,
+    42,
+    46,
+    50,
+    54,
+    59,
+    63,
+    68,
+    71,
+    75,
+    81,
+    83,
+    88,
+    88,
+    84,
+    84,
+    84
+  ],
+  "quantization_widths": {
+    "bevy_width0": 886,
+    "bevy_width1": 18954,
+    "reference_width0": 3,
+    "reference_width1": 19837
+  },
+  "calibration": {
+    "calibratable_joints": [
+      "head",
+      "lfoot",
+      "lhand",
+      "ltoes",
+      "rhand",
+      "root",
+      "rtoes"
+    ],
+    "excluded_best_spreads": {
+      "lfemur": {
+        "best_spread": 0.23122056701636456
+      },
+      "lhumerus": {
+        "best_spread": 0.14610524231345973
+      },
+      "lowerback": {
+        "best_spread": 0.0016302611045167052
+      },
+      "lradius": {
+        "best_spread": 0.15781412796971472
+      },
+      "lshoulderjoint": {
+        "best_spread": 0.001614912457125861
+      },
+      "ltibia": {
+        "best_spread": 0.4632157130911035
+      },
+      "neck": {
+        "best_spread": 0.0038385410231893055
+      },
+      "rfemur": {
+        "best_spread": 0.27100785656214443
+      },
+      "rfoot": {
+        "best_spread": 0.22572717331241576
+      },
+      "rhumerus": {
+        "best_spread": 0.0860586375343167
+      },
+      "rradius": {
+        "best_spread": 0.0639652774226247
+      },
+      "rshoulderjoint": {
+        "best_spread": 0.0016473684293939472
+      },
+      "rtibia": {
+        "best_spread": 0.5681969369040665
+      },
+      "thorax": {
+        "best_spread": 0.0006807183988336725
+      },
+      "upperback": {
+        "best_spread": 0.0010206232405294106
+      }
+    },
+    "excluded_joints": [
+      "lfemur",
+      "lhumerus",
+      "lowerback",
+      "lradius",
+      "lshoulderjoint",
+      "ltibia",
+      "neck",
+      "rfemur",
+      "rfoot",
+      "rhumerus",
+      "rradius",
+      "rshoulderjoint",
+      "rtibia",
+      "thorax",
+      "upperback"
+    ],
+    "status": "CALIBRATED",
+    "translation_mapping": {
+      "max_err": 0.0013121582031203616,
+      "perm": [
+        0,
+        1,
+        2
+      ],
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "provenance": {
+    "engine": "REAL (bevy_animation 0.20.1 AnimationClip::sample_clamped at pinned times over the Blender-exported glTF)",
+    "reference": "REAL (bvh-canon 0.1.0 reading of the fetched ACCAD file; exact decimals -> f64 by the declared rule)",
+    "scope_caveat": "agreement is over joint transform values, not rendered images (L3 §5 limitation applies)"
+  },
+  "no_verdict_fields": "this file carries NO verdict; verdicts live in verdict-*.json"
+}
